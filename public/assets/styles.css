@@ -1,0 +1,29 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #dff0d8; /* светло-зелёный фон */
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.flash {
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px;
+    font-weight: bold;
+    opacity: 1;
+    transition: opacity 0.5s ease;
+}
+
+.flash-success {
+    background-color: #e6ffe6;
+}
+
+.flash-error {
+    background-color: #ffe6e6;
+}
+
+.flash.hidden {
+  opacity: 0;
+}
